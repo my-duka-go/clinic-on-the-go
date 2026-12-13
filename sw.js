@@ -5,7 +5,7 @@
 // and is untouched by this file.
 
 const CACHE_PREFIX = 'clinic-otg-shell-';
-const CACHE_NAME = CACHE_PREFIX + 'v12-2026-12-13-50';
+const CACHE_NAME = CACHE_PREFIX + 'v13-2026-12-13-51';
 const SHELL_FILES = [
   './index.html',
   './manifest.json',
